@@ -1,0 +1,10 @@
+<?php
+
+// An API key of your Automatio account, for the people named below. It never reaches the browser.
+$config['automatio_research_api_key'] = '';
+
+// Who may spend the credits of that key: user names as they sign in, or ['*'] for everybody.
+$config['automatio_research_users'] = [];
+
+// People may enter a key of their own under Settings, Preferences. It is saved encrypted and goes before the key above.
+$config['automatio_research_own_key'] = true;

@@ -1,0 +1,32 @@
+<?php
+
+$labels = [];
+$labels['title'] = 'Recherche mit Automatio';
+$labels['button'] = 'Recherche';
+$labels['sender'] = 'Absender recherchieren';
+$labels['senderTitle'] = 'Den Automatio-Agenten nach der Firma hinter dieser Adresse fragen';
+$labels['senderQuestion'] = 'Wer steht hinter der Domain $domain? Was macht die Firma, wo ist sie eingetragen, und seit wann gibt es sie? Gibt es öffentliche Warnungen vor Mails oder Angeboten von ihr?';
+$labels['key'] = 'Automatio-API-Schlüssel';
+$labels['keyHelp'] = 'Erstellen Sie den Schlüssel auf automatio.ai unter Integrations, API keys. Schalten Sie dafür Agentenläufe ein und setzen Sie ein Kreditlimit. Er wird verschlüsselt gespeichert. Jede Frage verbraucht Credits dieses Kontos.';
+$labels['keySaved'] = 'Ein Schlüssel ist gespeichert. Leer lassen, um ihn zu behalten.';
+$labels['keyForget'] = 'Gespeicherten Schlüssel entfernen';
+$labels['noKey'] = 'Für Sie ist kein Automatio-API-Schlüssel eingetragen.';
+$labels['research'] = 'Frage recherchieren';
+$labels['draft'] = 'Entwurf schreiben';
+$labels['check'] = 'Text prüfen';
+$labels['read'] = 'Seite lesen';
+$labels['researchHint'] = 'Was möchten Sie wissen? Nennen Sie alles, was der Agent braucht. Er sieht Ihre Mails nicht.';
+$labels['draftHint'] = 'Worum soll es in dem Text gehen, und für wen?';
+$labels['checkHint'] = 'Fügen Sie den Text ein, dessen Aussagen geprüft werden sollen.';
+$labels['start'] = 'Starten';
+$labels['working'] = 'Der Agent arbeitet. Das kann einige Minuten dauern. Sie können das Fenster schließen und zurückkommen.';
+$labels['starting'] = 'Wird gestartet';
+$labels['reading'] = 'Die Seite wird gelesen';
+$labels['lost'] = 'Die Verbindung ist abgebrochen. Die Aufgabe läuft weiter.';
+$labels['again'] = 'Noch einmal versuchen';
+$labels['copy'] = 'Kopieren';
+$labels['copied'] = 'Kopiert';
+$labels['insert'] = 'In die Mail einfügen';
+$labels['fresh'] = 'Neue Frage';
+$labels['credits'] = 'Credits verbraucht';
+$labels['note'] = 'Das hat eine KI geschrieben. Prüfen Sie die Quellen, bevor Sie es verwenden.';

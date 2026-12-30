@@ -1,0 +1,17 @@
+{
+    "name": "automatio/automatio_research",
+    "type": "roundcube-plugin",
+    "description": "Research the company behind a sender, look something up while you write, and put the answer with its sources into your mail. With the Automatio agent.",
+    "license": "MIT",
+    "keywords": ["roundcube", "ai", "agent", "research", "compose", "automatio"],
+    "homepage": "https://github.com/automatio-co/roundcube-automatio",
+    "authors": [{ "name": "Automatio", "email": "support@automatio.ai", "homepage": "https://automatio.ai" }],
+    "support": { "email": "support@automatio.ai", "issues": "https://github.com/automatio-co/roundcube-automatio/issues" },
+    "require": {
+        "php": ">=8.1",
+        "automatio/automatio-php": "^1.1",
+        "roundcube/plugin-installer": "~0.3.5"
+    },
+    "extra": { "roundcube": { "min-version": "1.6.0" } },
+    "autoload": { "classmap": ["automatio_research.php"] }
+}

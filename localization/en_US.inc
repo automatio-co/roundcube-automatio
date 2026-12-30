@@ -1,0 +1,32 @@
+<?php
+
+$labels = [];
+$labels['title'] = 'Research with Automatio';
+$labels['button'] = 'Research';
+$labels['sender'] = 'Research the sender';
+$labels['senderTitle'] = 'Ask the Automatio agent about the company behind this address';
+$labels['senderQuestion'] = 'Who is behind the domain $domain? What does the company do, where is it registered, and since when does it exist? Are there public warnings about mails or offers from it?';
+$labels['key'] = 'Automatio API key';
+$labels['keyHelp'] = 'Make a key at automatio.ai under Integrations, API keys. Switch on agent runs for it and give it a credit limit. It is saved encrypted. Each question spends credits of that account.';
+$labels['keySaved'] = 'A key is saved. Leave this empty to keep it.';
+$labels['keyForget'] = 'Remove the saved key';
+$labels['noKey'] = 'No Automatio API key is set for you.';
+$labels['research'] = 'Research a question';
+$labels['draft'] = 'Write a draft';
+$labels['check'] = 'Check a text';
+$labels['read'] = 'Read a page';
+$labels['researchHint'] = 'What do you want to know? Name everything the agent needs, it does not see your mail.';
+$labels['draftHint'] = 'What should the text be about, and for whom?';
+$labels['checkHint'] = 'Paste the text whose statements should be checked.';
+$labels['start'] = 'Start';
+$labels['working'] = 'The agent is working. This can take a few minutes. You can close this window and come back.';
+$labels['starting'] = 'Starting';
+$labels['reading'] = 'Reading the page';
+$labels['lost'] = 'The connection was lost. The task keeps running.';
+$labels['again'] = 'Try again';
+$labels['copy'] = 'Copy';
+$labels['copied'] = 'Copied';
+$labels['insert'] = 'Insert into the mail';
+$labels['fresh'] = 'New question';
+$labels['credits'] = 'credits spent';
+$labels['note'] = 'An AI wrote this. Check the sources before you use it.';

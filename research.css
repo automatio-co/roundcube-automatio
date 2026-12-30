@@ -1,0 +1,2 @@
+.automatio-research-panel { padding: 0.5rem; }
+#taskmenu .automatio-research::before, .toolbar a.automatio-research::before, .menu a.automatio-research::before { content: "\f002"; font-family: "Icons"; font-weight: 900; }
