@@ -4,7 +4,7 @@
     "description": "Research the company behind a sender, look something up while you write, and put the answer with its sources into your mail. With the Automatio agent.",
     "license": "MIT",
     "keywords": ["roundcube", "ai", "agent", "research", "compose", "automatio"],
-    "homepage": "https://github.com/automatio-co/roundcube-automatio",
+    "homepage": "https://automatio.ai",
     "authors": [{ "name": "Automatio", "email": "support@automatio.ai", "homepage": "https://automatio.ai" }],
     "support": { "email": "support@automatio.ai", "issues": "https://github.com/automatio-co/roundcube-automatio/issues" },
     "require": {
